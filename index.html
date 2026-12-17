@@ -1,0 +1,63 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lendi Institute | CSE</title>
+<style>
+body{max-width:900px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Arial;color:#203040;background:#f6f8fb}
+header,section,footer{padding:1rem;margin:1rem 0;background:white;border-radius:8px}
+header,footer{background:#123b5d;color:white}nav a{color:inherit;margin-right:1rem}
+img{max-width:100%;height:auto}table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #9aabb8;padding:.5rem;text-align:left}th{background:#e7f0f7}
+label{display:block;margin:.6rem 0}input,select,textarea{padding:.45rem}
+</style>
+</head>
+<body>
+<header>
+<h1>Lendi Institute of Engineering and Technology</h1>
+<p>Department of <b>Computer Science and Engineering</b></p>
+<nav aria-label="Main navigation"><a href="#about">About</a> <a href="#courses">Courses</a> <a href="#timetable">Timetable</a> <a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section id="about">
+<h2>About the Department</h2>
+<p>Welcome to Lendi CSE. Learn and explore <i>technology</i> with us.</p>
+<p><u>Learning by doing</u> helps ideas stick. Visit the <a href="https://www.w3.org/" target="_blank" rel="noopener">W3C website</a>.</p>
+<p><mark>Supportive learning</mark>: H<sub>2</sub>O and x<sup>2</sup>.</p>
+<img src="college.jpg" width='600' height='100%' alt="College campus">
+</section>
+<section id="courses">
+<h2>Courses and Labs</h2>
+<ol><li>Programming Fundamentals</li><li>Data Structures</li><li>Database Systems</li></ol>
+<ul><li>Laboratories<ul><li>Database Lab<ul><li>MySQL</li><li>MongoDB</li></ul></li><li>Web Technology Lab</li></ul></li><li>Library</li></ul>
+<dl><dt>CSE</dt><dd>Computer Science and Engineering</dd><dt>HTML</dt><dd>HyperText Markup Language</dd></dl>
+</section>
+<section id="timetable">
+<h2>Class Timetable</h2>
+<table>
+<caption>Department of CSE — Weekly Schedule</caption>
+<thead><tr><th>Day</th><th>9:00–10:00</th><th>10:00–11:00</th><th>11:00–12:00</th></tr></thead>
+<tbody>
+<tr><th>Monday</th><td>HTML</td><td rowspan="2">Project work</td><td>Database Lab</td></tr>
+<tr><th>Tuesday</th><td>Data Structures</td><td>Programming</td></tr>
+<tr><th>Wednesday</th><td>Networks</td><td colspan="2">Seminar and Library</td></tr>
+</tbody>
+</table>
+</section>
+<section id="contact">
+<h2>Contact the Department</h2>
+<form action="#contact" method="get">
+<label for="name">Name: <input id="name" name="name" type="text" required></label>
+<label for="email">Email: <input id="email" name="email" type="email" required></label>
+<fieldset><legend>Preferred contact</legend><label><input type="radio" name="contact" value="email" checked> Email</label><label><input type="radio" name="contact" value="phone"> Phone</label></fieldset>
+<label><input type="checkbox" name="updates"> Send department updates</label>
+<label for="year">Year: <select id="year" name="year"><option>First</option><option>Second</option><option>Third</option><option>Fourth</option></select></label>
+<label for="message">Message: <textarea id="message" name="message" rows="3"></textarea></label>
+<button type="submit">Send</button> <button type="reset">Clear</button>
+</form>
+</section>
+</main>
+<footer><p>&copy; Lendi Institute — Department of CSE</p></footer>
+</body>
+</html>
